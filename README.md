@@ -34,7 +34,13 @@ The Bisection method is an iterative root-finding algorithm used because we are 
 
 * **Numerical Integration:** Uses the **4th-Order Runge-Kutta (RK4)** method for high-accuracy state transitions.
 * **Shooting Method:** Implements a **Bisection algorithm** to iteratively find the "Blasius Constant" ($f''(0) \approx 0.332$).
+![Shooting Method](output/iterations.png)
+
+*Fig-1 : Shooting method in action.*
 * **Physical Transformations:** Converts dimensionless similarity variables ($\eta$, $f'$) into real-world units (meters, m/s).
+![Similarity](output/similarity.png)
+
+*Fig-2 : Variation w.r.t similarity variable.*
 * **Visualizations:**
     * **Boundary Layer Growth:** Physical velocity profiles ($u$ vs. $y$) at various downstream positions ($x$).
     * **Shear Stress Decay:** Variation of wall shear stress ($\tau_w$) along the plate length ($x$).
@@ -48,8 +54,15 @@ This value is critical for calculating skin friction drag in aerodynamics and hy
 
 ### Physical Insights
 1.  **Velocity Profile:** The fluid follows the no-slip condition at the wall ($u=0$) and reaches 99% of the free-stream velocity at $\eta \approx 4.91$.
+![Velocity](output/velocity.png)
+
+*Fig-3 : Trend of velocity.*
+
 2.  **Boundary Layer Growth:** The thickness of the layer ($\delta$) grows proportionally to $\sqrt{x}$.
 3.  **Friction Decay:** The wall shear stress ($\tau_w$) is highest at the leading edge and decreases as $1/\sqrt{x}$ further downstream.
+![Shear Stress](output/shear_stress.png)
+
+*Fig-4 : Trend of Shear Stress.*
 
 ## Dependencies
 ```
